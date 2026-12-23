@@ -1,4 +1,3 @@
-## near-cache
 # L2 Near-Cache Computing: 연산 위치에 따른 성능 분석
 
 CPU에서 덧셈을 수행하는 방식과 L2 캐시 근처의 별도 연산기에서
